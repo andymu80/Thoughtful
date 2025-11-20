@@ -134,23 +134,6 @@ python -m unittest test_package_sorter.TestPackageSorter.test_rejected_bulky_by_
 python -m unittest test_package_sorter.TestPackageSorter
 ```
 
-### Expected Test Output
-
-```
-Ran 60 tests in 0.XXXs
-
-OK
-
-======================================================================
-TEST SUMMARY
-======================================================================
-Tests run: 60
-Successes: 60
-Failures: 0
-Errors: 0
-======================================================================
-```
-
 ## Examples
 
 ### Real-World Package Scenarios
@@ -204,24 +187,3 @@ The `sort()` function has:
 - **Time Complexity**: O(1) - constant time operations
 - **Space Complexity**: O(1) - no additional data structures
 - **Execution Time**: < 1ms per classification
-
-## Contributing
-
-When contributing, please ensure:
-
-1. All tests pass: `python test_package_sorter.py`
-2. Code follows PEP 8 style guidelines
-3. New features include corresponding tests
-4. Documentation is updated accordingly
-
-## License
-
-This project is provided as-is for assessment purposes.
-
-## Author
-
-Created as part of Thoughtful's technical assessment.
-
-## Questions or Issues?
-
-For questions about the implementation or to report issues, please reach out through the appropriate channels.
